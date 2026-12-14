@@ -1,0 +1,30 @@
+# Life OS demo
+
+A life dashboard drawn as a terrain map. Each hill is one part of a life: money, body, chess, study, build and mind. A hill is green when that part is doing better than its own last 28 days, and red when it is doing worse. A taller hill is closer to its goal.
+
+**Every number in this demo is invented.** It shows the design. It is not a real person's data.
+
+## Open it
+
+Open `index.html` in a browser. It is one file and needs no build step. A large screen shows it best.
+
+## How to move
+
+| Do this | To |
+|---|---|
+| Drag | Move the map |
+| Scroll in | Go one level deeper: life, area, metric, part |
+| Scroll out | Go back one level |
+| Click a label | Go there |
+| Type a name, then Enter | Jump to it |
+| Tab | Open or close the side panel |
+| Enter on a metric | Open its chart |
+| Esc | Close or go back |
+
+On a phone: tap to open, pinch to zoom, and use the MAP and PANEL buttons.
+
+## What is inside
+
+- 6 areas and 43 metrics, each with 90 days of history
+- A chart for every metric, with its usual level, a forecast and a goal date
+- Parts and deeper levels inside a metric, for example Spent, then Food, then Delivery
