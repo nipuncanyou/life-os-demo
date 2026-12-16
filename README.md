@@ -22,9 +22,12 @@ Open `index.html` in a browser. It is one file and needs no build step. A large 
 | TIME button, or Space | Open the time machine. Drag along the strip to see any day from 90 back to 30 ahead. Space replays the last 90 days |
 | Comma and full stop | Step the time machine one day back or forward |
 | BRIEF button | A short guided tour of what to fix, what is going well, and the biggest lever. Enter or Space for the next card |
+| WHAT IF button | Pick a hill and drag its number to see what the life index would be. Two buttons set every goal as reached, or every number to its own 90-day best. Nothing real changes, and it all resets when you leave |
+| Diamonds on the time strip | Turning points: the weeks the index moved most. Click one to jump to that day |
+| HELP button, or ? | A card listing every control |
 | Esc | Close or go back |
 
-On a phone: tap an area to zoom in, pinch out to go back, and use the MAP and PANEL buttons.
+On a phone: tap an area to zoom in, pinch out to go back, and use the MAP, TIME, BRIEF, WHAT IF and PANEL buttons.
 
 ## What is inside
 
@@ -34,3 +37,7 @@ On a phone: tap an area to zoom in, pinch out to go back, and use the MAP and PA
 - A time machine: the whole map redrawn for any past day, and a 30-day look ahead that assumes nothing changes
 - Biggest levers: how many index points each goal is worth
 - A flag on every hill that is at its 90-day best today
+- What if: change any number by hand and watch the map and the index respond
+- Turning points: the weeks the index moved most, and the number most behind each
+- You against you: on any past day, how many numbers today beats
+- Week rhythm and runs: the average for each weekday, and days in a row ahead of usual
