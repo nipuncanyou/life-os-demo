@@ -12,16 +12,16 @@ Open `index.html` in a browser. It is one file and needs no build step. A large 
 
 | Do this | To |
 |---|---|
+| Click or tap an area | Zoom into it. Click a hill inside it to go deeper |
 | Drag | Move the map |
 | Scroll in | Go one level deeper: life, area, metric, part |
 | Scroll out | Go back one level |
-| Click a label | Go there |
 | Type a name, then Enter | Jump to it |
 | Tab | Open or close the side panel |
 | Enter on a metric | Open its chart |
 | Esc | Close or go back |
 
-On a phone: tap to open, pinch to zoom, and use the MAP and PANEL buttons.
+On a phone: tap an area to zoom in, pinch out to go back, and use the MAP and PANEL buttons.
 
 ## What is inside
 
